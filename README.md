@@ -21,9 +21,11 @@ Install hanya requirement yang dibutuhkan:
 pip install -r "Phase 1 - Python Core for AI/requirements.txt"
 pip install -r "Phase 2 - LLM APIs & Prompting/requirements.txt"
 pip install -r "Phase 3 - Gen AI Libraries /Module 11 - Vector Databases/requirements.txt"
+pip install -r "Phase 5 - Deployment & Production/requirements.txt"
 ```
 
 Untuk modul Phase 3 lainnya, pilih `requirements.txt` di folder modul terkait. Jika menemui konflik versi, buat virtual environment terpisah untuk modul tersebut.
+Requirements Phase 5 mencakup library aplikasi Streamlit, API FastAPI, dan metrik Prometheus, dengan batas versi agar tetap kompatibel dengan stack bersama dari fase sebelumnya. Instal di `.venv` proyek yang sama; environment `.venv-crewai` tetap terpisah.
 
 ## API keys dan `.gitignore`
 
