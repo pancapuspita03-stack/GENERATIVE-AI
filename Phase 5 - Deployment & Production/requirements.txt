@@ -1,0 +1,18 @@
+# Shared dependencies: keep compatible with the earlier phases.
+numpy>=1.26,<2
+pandas>=2,<3
+pydantic>=2,<3
+openai>=1,<3
+python-dotenv>=1,<2
+chromadb>=1,<2
+httpx>=0.27,<1
+
+# Phase 5 applications and API server.
+streamlit>=1.40,<2
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+prometheus-client>=0.20,<1
+prometheus-fastapi-instrumentator>=7,<8
+
+# Test suite used by the FastAPI module.
+pytest>=8,<10

@@ -2,8 +2,14 @@
 .env.*
 !.env.example
 .venv/
+.venv-crewai/
 venv/
 __pycache__/
 *.py[cod]
 .DS_Store
 lora_rag_qa/
+
+# Local Phase 5/6 runtime data and credentials.
+Phase 5 - Deployment & Production/**/data/*.db
+Phase 6 - Portfolio Projects/p01_research_assistant/data/chroma_db/
+Phase 6 - Portfolio Projects/p03_content_studio/.crewai_cache/
